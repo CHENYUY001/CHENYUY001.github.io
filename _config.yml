@@ -1,0 +1,7 @@
+# GitHub Pages serves the generated HTML and omits authoring sources.
+exclude:
+  - _content
+  - _templates
+  - scripts
+  - README.md
+  - static/assets/img/schools/SOURCES.md
