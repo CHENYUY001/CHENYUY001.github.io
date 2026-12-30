@@ -1,5 +1,5 @@
 - **DoubleFree: Exploiting Exploration History for Rollout-Free Multi-Task LLMs Training**<br>
-  Yingping Wang, Min Cai, Chenyu Yuan, Xi Ye, Zhijiang Guo, **Jiayi Huang**.<br>
+  Yingping Wang, Min Cai, **Chenyu Yuan**, Xi Ye, Zhijiang Guo, Jiayi Huang.<br>
   *International Conference on Learning Representations (ICLR)*, April 2027. **Accepted.**
 
 - **Glaive: Cleaving Bandwidth and Latency Scheduling for Efficient Non-uniform All-to-All Collective Communication**<br>
